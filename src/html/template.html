@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; font-src data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Ong Family History — Family Archive</title>
+<style>%%CSS%%</style></head>
+<body class="explore"><div id="screen">
+<header id="masthead"><div class="identity"><button class="brand" data-page="tree" title="Return to the tree" aria-label="Ong Family History, return to tree"><svg aria-hidden="true" viewBox="0 0 42 44" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 41V16M21 26Q3 23 5 10Q18 10 21 26ZM21 34Q39 31 37 18Q24 18 21 34ZM21 18Q13 10 21 2Q29 10 21 18Z"/><path d="M9 41H33M21 26L10 16M21 34L32 24"/></svg><span>Ong Family<span class="brandEnd"> History</span></span></button>
+<div id="sectionPath" aria-label="Current section" hidden><span id="sectionName"></span><span id="sectionView"></span></div>
+</div>
+%%NAV%%
+<div class="headend"><button id="finder" title="Find a person ( / )" aria-label="Find a person"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8" cy="8" r="6"/><path d="m12.5 12.5 5.5 5.5"/></svg></button><button id="back" title="Previous person or page and view" aria-label="Back" disabled><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M18 10H2m7 7-7-7 7-7"/></svg><span>Back</span></button></div>
+</header>
+<main>
+<section class="page" id="tree">
+%%TOOLS%%
+</section>
+<section class="page wrap reading" id="bibliography" hidden></section>
+<section class="page wrap reading" id="register" hidden></section>
+<section class="page wrap reading" id="artifacts" hidden></section>
+<section class="page wrap reading" id="timeline" hidden></section>
+<section class="page" id="places" hidden></section>
+<section class="page wrap reading" id="stories" hidden></section>
+<section class="page wrap reading" id="discover" hidden><h1>Discoveries</h1>
+<p class="intro">Explore the evidence for family relationships and the questions still open. <span id="findingRef"></span></p>
+<div class="filters"><input id="dq" type="search" placeholder="Search people, places or findings" aria-label="Search discoveries"><select id="kind" aria-label="Discovery type"></select></div><div id="results"></div></section>
+<section class="page wrap reading" id="research" hidden></section>
+</main><footer>Ong Family History &nbsp; · &nbsp; Public archive edition &nbsp; · &nbsp; Revised 29 December 2026 <button data-page="research" class="link">Sources &amp; methods ↑</button></footer>
+<dialog id="viewer" aria-label="Document viewer"></dialog><dialog id="dialog"><div class="diahead"><b id="dialogtitle"></b><button id="close" aria-label="Close and return">Close ×</button></div><div id="inside"></div></dialog>
+<div id="status" role="status" aria-live="polite"></div></div>
+<div id="paper"></div>
+<script>const DATA=%%DATA%%;
+%%JS%%
+</script></body></html>

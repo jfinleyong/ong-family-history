@@ -1,0 +1,32 @@
+<div id="tools">
+<div class="seg" id="scopeSwitch" role="group" aria-label="Tree view">
+<button id="single" data-scope="single"><svg viewBox="0 0 20 20"><circle cx="10" cy="6" r="3.5"/><path d="M3 18a7 6 0 0114 0"/></svg>Individual</button>
+<button id="all" data-scope="all"><svg viewBox="0 0 20 20"><circle cx="10" cy="4" r="2.5"/><circle cx="4" cy="15" r="2.5"/><circle cx="16" cy="15" r="2.5"/><path d="M10 7v3M4 12v-2h12v2"/></svg>Whole tree</button></div>
+<button id="search" type="button" title="Change person ( / )"><svg viewBox="0 0 20 20"><circle cx="8" cy="8" r="6"/><path d="M12.5 12.5L18 18"/></svg><strong id="focusName"></strong><span>Change person</span></button>
+<div id="options"><button id="optionsKey" aria-label="View settings" aria-expanded="false" aria-controls="moreOptions" title="View settings"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M2 6h3m5 0h8M2 14h8m5 0h3"/><circle cx="7.5" cy="6" r="2.35"/><circle cx="12.5" cy="14" r="2.35"/></svg><span id="viewLabel">View</span><svg class="downmark" viewBox="0 0 16 16" aria-hidden="true"><path d="m3 6 5 5 5-5"/></svg></button>
+<div id="moreOptions" hidden>
+<div id="views"><div class="eyebrow">Individual view</div>
+<div class="seg" id="shape" role="group" aria-label="Individual layout"><button id="rect"><svg viewBox="0 0 20 20"><path d="M3 2h5v5H3zM12 2h5v5h-5zM8 13h5v5H8zM5.5 7v3h9V7m-4 3v3"/></svg>Tree</button><button id="radial"><svg viewBox="0 0 20 20"><path d="M1 15a9 9 0 0118 0zM6 15a4 4 0 018 0M10 6v5M3.5 9l3.5 3M16.5 9L13 12"/></svg>Fan</button></div>
+<div id="rangeFrom"></div>
+<div id="treeDepths" class="viewFields" role="group" aria-label="Generations from the center person">
+<label for="above">Ancestors<select id="above" aria-label="Ancestor generations above"></select></label>
+<label for="below">Descendants<select id="below" aria-label="Descendant generations below"></select></label>
+</div>
+<label id="fanRange" class="viewFields" for="depth" hidden>Ancestor fan<select id="depth" aria-label="Fan generations"></select></label>
+<div id="rangeNote" role="status" hidden></div>
+</div>
+<div id="worldSettings" hidden><label for="highlight">Highlight</label><select id="highlight" title="Highlight on the whole tree" aria-label="Highlight on the whole tree"><option value="">All branches</option><option value="ong">Ong &amp; Onge</option><option value="route">Relationship path</option><option value="pick">Choose surname…</option></select></div>
+<div class="menuLine"></div><button id="returnHome">Return to John Doyle Ong</button>
+<button id="overview">Browse connected groups</button>
+<button id="print">Print branch</button><button id="full">Full screen</button>
+<button id="help">How to use the tree</button></div></div>
+</div>
+<div id="stage">
+<div class="pane">
+<div id="canvas"><canvas id="network" aria-hidden="true" hidden></canvas><svg id="plot" tabindex="0" aria-label="Family tree" xmlns="http://www.w3.org/2000/svg"><g id="drawing"></g></svg>
+<div id="graphTip" hidden></div>
+
+<button id="mini" hidden aria-label="Navigate overview" title="Click to move around the whole tree"><canvas id="miniMap"></canvas></button>
+<div class="zoom"><button id="zout" aria-label="Zoom out">−</button><output id="pct"></output><button id="zin" aria-label="Zoom in">+</button><button id="fit" title="Fit the full view (F)">Fit</button><button id="reset" title="Locate the selected person (Home)">Locate</button></div></div>
+<div class="legend"><span id="shown" aria-live="polite"></span><span id="keyline"></span><button id="inspector" aria-expanded="true" aria-controls="detail" title="Show or hide person details"><svg viewBox="0 0 20 20"><rect x="1.7" y="3" width="16.6" height="14" rx="2"/><path d="M12 3v14"/></svg><span>Details</span></button></div></div>
+<aside id="detail" aria-label="Person details"></aside></div>

@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.jpg binary
+*.png binary
+*.pdf binary
+editions/**/*.html -text -diff linguist-generated=true
+data/** linguist-vendored=true

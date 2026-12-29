@@ -1,0 +1,31 @@
+# Private inputs never belong in the public repository.
+private/
+work/
+raw/
+unfiltered/
+*.ged
+*.gedcom
+*.ged.zip
+*.gedcom.zip
+*.ftm
+*.ftmb
+*.dna
+mapping.json
+baseline.*
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.sqlite*
+*.db
+*.log
+# Only curated editions and reviews are committed.
+/build/
+/dist/
+/tmp/
+__pycache__/
+*.py[cod]
+.venv/
+node_modules/
+.DS_Store

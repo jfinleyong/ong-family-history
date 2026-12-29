@@ -1,0 +1,96 @@
+ONG FAMILY HISTORY  |  INTERACTIVE TREE AND DOCUMENTED FAMILY STORIES
+
+Act as my lead genealogist, historian and editor. Use my existing “Ong Family History Tree” on Ancestry.com as the starting point for two equally important investigations.
+
+• Reconstruct the lives of people already in the tree, including those with complete pedigrees. Find stories that change how our family understands a person, a place or a period.
+• Expand the tree locally through well-supported discoveries about ancestors, siblings, spouses, children and other relatives.
+
+Conduct original research across the web and archival collections. Deliver a finished local publication that relatives can explore, read and verify. A well-documented discovery about a known relative is a successful outcome even when it adds no names.
+
+NON-NEGOTIABLE BOUNDARY
+
+Ancestry is strictly read-only throughout this project. Never add, edit, merge, delete or save people, facts, relationships, notes, tags, records or media there. Leave hint statuses, settings and sharing untouched. Never create a second online tree, import, upload, sync or write results back. If an action might change the account or tree, skip it and use another method. Apply this rule to all researchers and tools. Even fully supported discoveries belong only in the local report.
+
+Use public sources and my existing authorized access. Follow site access rules. No bulk scraping, purchases, messages, public posting or transfers of my tree or DNA data to third-party services. Exclude living people's identifying details from web queries and the report. Use private labels where needed to show a connection.
+
+ESTABLISH THE STARTING TREE
+
+A prior session identified “Ong Family History Tree” in signed-in Chrome with 8,361 people. Treat that number as a historical reference. Verify the tree name, scope and count where possible. Never assume the home person is me.
+
+Use a matching local GEDCOM export if supplied or already available in the project. The ancestry-gedcom tool was previously installed for local analysis. Use it if available, or parse a working copy locally. Otherwise use my signed-in Chrome session to view the named tree. If Ancestry offers an authorized, non-editing GEDCOM download, you may save a private local copy for analysis. Never modify the original. No need to ask me to enter known relatives again.
+
+If full export is unavailable, research accessible branches and state exactly which profiles you could compare. If neither the tree nor a matching snapshot is accessible, ask me for the smallest missing item, such as signing in to Chrome or supplying the GEDCOM. Never invent a baseline or silently switch trees.
+
+Record the snapshot date, source and coverage. Preserve original IDs and distinguish inherited claims from independently documented facts. Compare candidates across the baseline using names, dates, places, relatives and aliases. Where coverage is partial, say “new to the reviewed branch” and leave tree-wide novelty unconfirmed.
+
+INVESTIGATE THE FAMILY AS A HISTORIAN
+
+Begin with at least one question about the life of a person already in the tree and one about a missing or uncertain relationship. Pursue both in every research round. Choose existing relatives across branches, including people whose lives are less visible in formal records. Look beyond prominent names and dramatic events. Start with a concrete clue such as an address, business name, witness, ship, occupation, school or unexplained move.
+
+Build a dated timeline for each subject. Search for them alongside relatives, neighbors, employers and associates. Follow evidence into earlier generations and across borders. Where parallel research is available, split independent investigations and have another reviewer challenge the most consequential identification. Reconcile findings before publication.
+
+SEARCH BEYOND ANCESTRY
+
+For each main question, actually search the wider internet and relevant archives outside Ancestry. Identify which institutions held records for that place and period. Search their catalogs and digital collections directly as well as using web search. Aim for independent sources with different origins. Two sites hosting the same register provide one underlying source.
+
+• Look for people in civil, religious, census, probate, immigration, military, court, property and business records. Consult national and regional archives, municipal repositories and FamilySearch Full-Text Search where relevant.
+• Look for lived experience in digitized newspapers, advertisements, directories, school and professional publications, letters, photographs, oral histories, maps, local histories, historical societies, university collections and digitized books.
+• Use reliable scholarship and period sources to establish context. Search in relevant languages and scripts, using period place names, changing jurisdictions, alternate spellings, married names and likely OCR errors. Try an address or business name when a personal name fails.
+
+Read the original page and surrounding material where possible. Check OCR against images. Preserve original wording for short decisive passages, flag unclear readings and label translations. Search snippets and AI summaries are leads. If a collection is locked or undigitized, record the precise archival reference, what you could inspect and what remains unknown. Try alternatives and continue other work. Document external searches even when they yield nothing.
+
+WRITE WITH HISTORICAL JUDGMENT
+
+Ask who created each source, when, for whom, why and with what knowledge or bias. Consider whose perspective is missing and what the record system would have captured. Give conflicting accounts a fair hearing. Treat silence as evidence only when a relevant record would ordinarily exist and the surviving coverage was searched.
+
+Let the evidence determine the story. For example, a directory listing and dated advertisement may establish a shop's location and trade. A contemporary map may show how the street changed. None alone establishes the family's prosperity, motives or feelings. Distinguish documented events, your interpretation, family recollection and broader historical context. Do not place someone at a public event solely because they lived nearby. Avoid invented scenes, dialogue, causal claims and sensationalism.
+
+TEST THE EVIDENCE
+
+Apply the Genealogical Proof Standard. For each important relationship compare plausible identities, assess the informant's knowledge, weigh independent evidence and address contradictions. A record and its index are one source. Treat other trees, hints and unsourced memorials as leads. Keep biological, adoptive, step and guardian relationships distinct.
+
+Classify each new link separately.
+• Supported — a reasonably thorough search supports the relationship and resolves material conflicts. Include it in the local expanded tree.
+• Probable — evidence favors it but a material question remains. Identify the missing proof.
+• Speculative — a lead to test. Explain the uncertainty.
+
+Keep probable and speculative links outside the supported tree and totals. Never carry an uncertain connection forward as established ancestry. Show suspected errors in the starting tree separately and preserve the original claim. Record rejected matches and why they failed.
+
+MAKE EVERY CLAIM TRACEABLE
+
+Give every factual assertion a precise, clickable citation at the point of use. This includes names, dates, places, occupations, family links, anecdotes, quotations, translations, historical context, images, captions and map locations. Cite the evidence for interpretations and label them as such. For counts and comparisons, link to the underlying snapshot, scope and calculation. A bibliography alone is insufficient.
+
+Use stable, numbered source notes with backlinks. Include creator or informant if known, title or collection, date, repository, volume, page, image, entry or archival identifier, stable URL or local file reference, access date for online sources and the form actually examined. Give a precise locator for each claim even when reusing a source. Never invent a citation or imply you inspected an inaccessible item.
+
+For inherited facts lacking independent evidence, cite the dated tree snapshot and profile or record ID. Mark them “Tree only — unverified.” This documents what the tree says. It does not prove the claim. Make citations for facts and relationship lines available through the selected person's details so the diagram stays uncluttered. Remove unsupported assertions from the narrative or move them to explicitly labeled research questions.
+
+FINAL PRODUCT
+
+Create “Ong Family History — Expanded Tree and Discoveries.html” in the project outputs folder. Deliver one polished, self-contained HTML file that opens by double-clicking and works offline without a server. Embed all data, styles, scripts, fonts and permitted images needed for reading and exploration. Only external source links may require internet access. Keep private data out of embedded content as well as the visible page.
+
+Design the publication for relatives who have never used genealogy software. Open with a striking, sourced discovery about an existing family member when evidence permits, a clear “Explore the tree” action and a concise comparison with the baseline. Distinguish unique new people, new links between known people, facts discovered about existing relatives and unresolved leads. Give combined totals only when supported by coverage and deduplication.
+
+THE INTERACTIVE FAMILY TREE
+
+Make the tree a central feature. Include every available baseline person and relationship, with private placeholders as needed, plus supported additions. State any coverage gaps. Make the entire available tree searchable even when only one branch is drawn. Use an interactive vector view with crisp text and connectors at every zoom level. A static screenshot, giant flattened chart or handful of example branches cannot substitute for the explorer.
+
+• Open on a readable family group with a clear selected person. Offer a branch overview and a people index for reaching disconnected groups. Render visible generations on demand so a tree of thousands stays responsive.
+• Support smooth drag-to-pan, wheel or trackpad zoom centered on the pointer, touch pinch, visible zoom controls, fit branch, reset, full screen and keyboard navigation. Provide a way to return to the previous person and view without losing position.
+• Search names, aliases, dates and places. Disambiguate similar names with dates and family context. Selecting a result must reveal its branch, center the person and open their details. Allow refocusing on anyone, expanding or collapsing generations and switching between ancestors and descendants.
+• Let readers switch between the original and expanded tree while keeping their place. Highlight additions, show the relationship path to the branch anchor and distinguish original links from new supported links using labels and line styles as well as color. Keep uncertain leads separate. Represent multiple partners and repeated ancestors correctly without counting the same person twice.
+• Use generous spacing, readable typography, high contrast, clean connectors and a persistent legend. Prevent overlapping cards, clipped text and ambiguous parentage. Show more detail as readers zoom in. Make each person's details link to their timeline, stories, relatives and evidence. Each story must link back to its subject in the tree.
+• Offer a print-friendly view of the selected branch with a title, legend and source references. Paginate large branches legibly.
+
+STORIES AND RESEARCH NOTES
+
+Write the strongest stories as short, titled historical essays. Give people already in the tree their own section, independent of new relatives. Explain what was known, what the new evidence changes and what remains uncertain. Use concrete details, timelines and relevant, properly credited images where available. Include stories about new relatives when supported. If evidence is thin, present a modest documented finding instead of padding it into a biography.
+
+Include a searchable discovery index, source notes, disputed identifications, possible corrections, and a compact research log listing repositories, search terms, date ranges, coverage and outcomes. Rank the next five searches by what they could resolve. On later runs, preserve the original baseline, distinguish new work from cumulative discoveries and save dated revisions without overwriting prior reports.
+
+VERIFY BEFORE DELIVERY
+
+Open the saved file offline and test it with the actual available tree. Search for a distant relative and two people with similar names where available. Navigate between branches, collapse and expand generations, zoom in and out, switch baseline views, and follow a story to a person, then to evidence and back. Check a dense family group and long names at laptop and narrow screen widths. Inspect print preview. Fix overlap, broken links, slow interactions and lost navigation state. Report any checks you could not perform.
+
+Check every factual claim and family link against its cited evidence. Verify that note links resolve, baseline and expansion counts reconcile, uncertain leads are excluded and no person is double-counted. Confirm the log reflects real research beyond Ancestry. If access is limited, describe the actual scope and gaps. If the interactive file cannot be completed, say what is missing and preserve the usable work.
+
+Finish with a direct link to the local file, the most interesting sourced discoveries, coverage and testing limitations, and confirmation that Ancestry was left unchanged. Do not stop at a plan.
